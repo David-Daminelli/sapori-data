@@ -58,8 +58,11 @@ class Cardapio:
     week_df = pd.DataFrame(regs)
     week_df['item'] = week_df['item'].str.lower()
     week_df = week_df.replace('ovos cozidos', 'ovozido').\
+                      replace('ovo cozido', 'ovozido').\
+                      replace('ovos fritos', 'ovo frito').\
                       replace('abóbora', 'abróba').\
-                      replace('abobrinha', 'abrobinha')
+                      replace('abobrinha', 'abrobinha').\
+                      replace('pudim de pão', 'pudim de padaria')
 
     # verifica itens faltantes
     verify = week_df[(week_df['category'].isin(['Prato Principal', 'Guarnição', 'Sobremesa']))]['item']
