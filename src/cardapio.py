@@ -87,7 +87,18 @@ class Cardapio:
       if not dups.empty: # Se tiver duplicadas, não faz nada
         print(f'Duplicates on {path}')
         pass
-      else: # Se não tiver, salva
+      else: # Se não tiver
+        # checa se tme itens faltando após o merge e salva
+        mask = (merged_df['category'].isin(['Prato Principal', 'Guarnição', 'Sobremesa']))
+        verify = merged_df[mask]['item']
+        mask = ~verify.isin(self.DB['Prato'])
+        missing = verify.loc[mask]
+        if not missing.empty:
+          print('Missing Values!')
+          for i in missing:
+            print(i)
+          raise Exception('Missing Values')
+        # Salva se estiver tudo ok
         merged_df.to_csv(OUTPATH, mode='a', header=False, index=False)
         self._week_db = merged_df
 
