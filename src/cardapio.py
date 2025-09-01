@@ -19,7 +19,7 @@ class Cardapio:
     self.weeks_path = weeks_path
 
     ## db completo com todas as notas
-    self._FULL_DB = pd.read_excel(os.path.join(full_db_path, 'cardapio.xlsx'))
+    self._FULL_DB = pd.read_excel(os.path.join(full_db_path, 'cardapio.xlsx')).drop(columns='Comentário')
     #Lowercase pra não ser casesensitive
     self._FULL_DB['Prato'] = self._FULL_DB['Prato'].str.lower()
 
@@ -73,7 +73,7 @@ class Cardapio:
       for i in missing:
         print(i)
       raise Exception('Missing Values')
-    self._add_week_db(week_df, path)
+    return self._add_week_db(week_df, path)
 
   def _add_week_db(self, df, path):
     OUTPATH = os.path.join(self.weeks_path, 'weeks.csv')
@@ -86,6 +86,8 @@ class Cardapio:
       dups = merged_df[merged_df.duplicated(keep=False)].drop_duplicates()
       if not dups.empty: # Se tiver duplicadas, não faz nada
         print(f'Duplicates on {path}')
+        print(dups)
+        return merged_df
         pass
       else: # Se não tiver
         # checa se tme itens faltando após o merge e salva
@@ -99,7 +101,7 @@ class Cardapio:
             print(i)
           raise Exception('Missing Values')
         # Salva se estiver tudo ok
-        merged_df.to_csv(OUTPATH, mode='a', header=False, index=False)
+        merged_df.to_csv(OUTPATH, index=False)
         self._week_db = merged_df
 
   @property
@@ -125,6 +127,76 @@ class Cardapio:
   @property
   def week_db(self):
     return self._week_db.copy()
+
+  @property
+  def people(self):
+    exclude = ['Prato', 'Classificação', 'Média', 'mean']
+    ppl = [x for x in self.DB.columns if x not in exclude]
+    return ppl
+
+  @property
+  def join_week_db(self):
+    x = pd.merge(self.week_db, self.DB, how='left', left_on='item', right_on='Prato').drop(columns=['Prato', 'Classificação', 'Média'])
+    return x
+
+  @property
+  def group_week_db(self):
+    df = self.join_week_db
+    cols = df.drop(columns=["date", "category", "item"]).columns
+    gpdf = df.groupby(['date', 'category'], as_index=False)[cols].max()
+    return gpdf
+
+  def grade_per_day(self, func=None):
+    if func == None:
+      func = self._rms
+    df = self.group_week_db.drop(columns='category')
+    groupedf = (df.groupby('date', as_index=False)
+                .agg(func))
+    return groupedf
+
+  def last_week_rank(self, person='mean'):
+    df = self.last_week_db
+    idx = df.fillna(0).groupby(['date', 'category'])[person].rank(method='first', ascending=False)
+    df['rank'] = idx
+    df = df[df['rank']==1][['date', 'category', 'item', person]]
+    return df.reset_index(drop=True)
+
+  @property
+  def last_week_db(self):
+    df = self.join_week_db
+    df['datetime'] = pd.to_datetime(df['date'], format='%d/%m/%Y')
+    df['week'] = df['datetime'].dt.isocalendar().week
+    last_week = df[df['week'] == df['week'].max()].drop(columns=['datetime', 'week'])
+    return last_week
+
+  @property
+  def last_week_group(self):
+    df = self.group_week_db
+    df['datetime'] = pd.to_datetime(df['date'], format='%d/%m/%Y')
+    df['week'] = df['datetime'].dt.isocalendar().week
+    last_week = df[df['week'] == df['week'].max()].drop(columns=['datetime', 'week'])
+    return last_week
+
+  def last_week_grade(self, func=None):
+    df = self.grade_per_day(func)
+    df['datetime'] = pd.to_datetime(df['date'], format='%d/%m/%Y')
+    df['week'] = df['datetime'].dt.isocalendar().week
+    last_week = df[df['week'] == df['week'].max()].drop(columns=['datetime', 'week'])
+    return last_week
+
+  def _mean(self, x):
+    if x.notna().any():
+      mn = np.nanmean(x)
+    else:
+      mn = np.nan
+    return mn
+
+  def _rms(self, x):
+    if x.notna().any():
+        rms = np.sqrt(np.nanmean(x**2))
+    else:
+        rms = np.nan
+    return rms
 
   def mean_dict(self, person='mean'):
     normalized_grade = self.DB[person]/4 * 10
