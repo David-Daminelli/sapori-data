@@ -50,92 +50,7 @@ date,category,item
 06/08/2025,Sobremesa,sopa fria diet
 06/08/2025,Sobremesa,gelatina original
 06/08/2025,Sobremesa,gelatina diet
-07/08/2025,Prato Principal,contrafilé grelhado acebolado
-07/08/2025,Prato Principal,filé de merluzão
-07/08/2025,Prato Principal,ovozido
-07/08/2025,Prato Principal,bolinho de soja
-07/08/2025,Guarnicao,batata frita
-07/08/2025,Guarnicao,jiló
-07/08/2025,Saladas,agrião
-07/08/2025,Saladas,nabo ralado
-07/08/2025,Saladas,beterraba cozida
-07/08/2025,Saladas,maionese de legumes
-07/08/2025,Saladas,vinagrete
-07/08/2025,Sopa,creme de beterraba
-07/08/2025,Sobremesa,doce de banana
-07/08/2025,Sobremesa,mamão
-07/08/2025,Sobremesa,pudim de morango diet
-07/08/2025,Sobremesa,gelatina original
-07/08/2025,Sobremesa,gelatina diet
-08/08/2025,Prato Principal,filé mignon suíno
-08/08/2025,Prato Principal,frango surpresa
-08/08/2025,Prato Principal,ovo frito
-08/08/2025,Prato Principal,pastel assado
-08/08/2025,Guarnicao,creme de milho
-08/08/2025,Guarnicao,abróba
-08/08/2025,Saladas,alface
-08/08/2025,Saladas,tomate
-08/08/2025,Saladas,cenoura cozida
-08/08/2025,Saladas,guacamole
-08/08/2025,Saladas,molho caseiro
-08/08/2025,Sopa,creme de ervilha
-08/08/2025,Sobremesa,sorvete de massa
-08/08/2025,Sobremesa,salada de frutas
-08/08/2025,Sobremesa,creme de manga diet
-08/08/2025,Sobremesa,gelatina original
-08/08/2025,Sobremesa,gelatina diet
-04/08/2025,Prato Principal,bife grelhado a fricandole
-04/08/2025,Prato Principal,filé de dourado
-04/08/2025,Prato Principal,ovozido
-04/08/2025,Prato Principal,fritada de legumes
-04/08/2025,Guarnicao,macarrão ao sugo
-04/08/2025,Guarnicao,maxixe
-04/08/2025,Saladas,alface
-04/08/2025,Saladas,tomate
-04/08/2025,Saladas,abróba
-04/08/2025,Saladas,trigo com palmito
-04/08/2025,Saladas,molho de alho
-04/08/2025,Sopa,caldinho de feijão
-04/08/2025,Sobremesa,quindim
-04/08/2025,Sobremesa,pêra
-04/08/2025,Sobremesa,compota de goiaba diet
-04/08/2025,Sobremesa,gelatina original
-04/08/2025,Sobremesa,gelatina diet
-05/08/2025,Prato Principal,lagarto assado
-05/08/2025,Prato Principal,frango assado
-05/08/2025,Prato Principal,ovo frito
-05/08/2025,Prato Principal,escondidinho de proteína de soja
-05/08/2025,Guarnicao,mandioca
-05/08/2025,Guarnicao,brócolis
-05/08/2025,Saladas,rúcula
-05/08/2025,Saladas,rabanete
-05/08/2025,Saladas,quiabo
-05/08/2025,Saladas,húngara
-05/08/2025,Saladas,vinagrete
-05/08/2025,Sopa,creme de suíço
-05/08/2025,Sobremesa,pudim creme cheese
-05/08/2025,Sobremesa,melão
-05/08/2025,Sobremesa,abacaxi assado diet
-05/08/2025,Sobremesa,gelatina original
-05/08/2025,Sobremesa,gelatina diet
-06/08/2025,Prato Principal,feijoada
-06/08/2025,Prato Principal,filé de frango grelhado
-06/08/2025,Prato Principal,omelete
-06/08/2025,Prato Principal,lasanha de abrobinha
-06/08/2025,Guarnicao,farofa
-06/08/2025,Guarnicao,couve
-06/08/2025,Saladas,alface
-06/08/2025,Saladas,pepino
-06/08/2025,Saladas,chuchu
-06/08/2025,Saladas,quiabo com milho
-06/08/2025,Saladas,vinagrete
-06/08/2025,Sopa,lentilha
-06/08/2025,Sobremesa,pudim de padaria
-06/08/2025,Sobremesa,laranja
-06/08/2025,Sobremesa,sopa fria diet
-06/08/2025,Sobremesa,gelatina original
-06/08/2025,Sobremesa,gelatina diet
-07/08/2025,Prato Principal,contrafilé grelhado acebolado
+07/08/2025,Prato Principal,contrafilé grelhado
 07/08/2025,Prato Principal,filé de merluzão
 07/08/2025,Prato Principal,ovozido
 07/08/2025,Prato Principal,bolinho de soja
@@ -189,7 +104,7 @@ date,category,item
 12/08/2025,Prato Principal,bife à parmegiana
 12/08/2025,Prato Principal,salmão
 12/08/2025,Prato Principal,ovozido
-12/08/2025,Prato Principal,almôndegas de proteína de soja ao sugo
+12/08/2025,Prato Principal,almôndegas de proteína de soja
 12/08/2025,Guarnicao,farofa
 12/08/2025,Guarnicao,abróba refogada
 12/08/2025,Saladas,escarola
@@ -206,7 +121,7 @@ date,category,item
 12/08/2025,Sobremesa,gelatina diet
 13/08/2025,Prato Principal,costelinha suína
 13/08/2025,Prato Principal,strogonoff de frango
-13/08/2025,Prato Principal,omelete
+13/08/2025,Prato Principal,ovozido
 13/08/2025,Prato Principal,crepe de ricota com espinafre
 13/08/2025,Guarnicao,batata palha
 13/08/2025,Guarnicao,repolho
@@ -223,7 +138,7 @@ date,category,item
 13/08/2025,Sobremesa,gelatina original
 13/08/2025,Sobremesa,gelatina diet
 14/08/2025,Prato Principal,carne assada
-14/08/2025,Prato Principal,filé de tilápia
+14/08/2025,Prato Principal,filé de tilápia à milanesa
 14/08/2025,Prato Principal,ovo frito
 14/08/2025,Prato Principal,quiche de alho poró
 14/08/2025,Guarnicao,polenta cremosa
@@ -256,3 +171,249 @@ date,category,item
 15/08/2025,Sobremesa,curau diet
 15/08/2025,Sobremesa,gelatina original
 15/08/2025,Sobremesa,gelatina diet
+18/08/2025,Prato Principal,filé de frango grelhado
+18/08/2025,Prato Principal,almôndega
+18/08/2025,Prato Principal,ovo frito
+18/08/2025,Prato Principal,batata recheada com proteína
+18/08/2025,Guarnicao,nhoque de queijo ao sugo
+18/08/2025,Guarnicao,cenoura
+18/08/2025,Saladas,alface
+18/08/2025,Saladas,tomate
+18/08/2025,Saladas,pimenta cambuci
+18/08/2025,Saladas,couve-flor com pimentões
+18/08/2025,Saladas,molho de orégano
+18/08/2025,Sopa,feijão com macarrão
+18/08/2025,Sobremesa,cocada
+18/08/2025,Sobremesa,melancia
+18/08/2025,Sobremesa,gelatina de goiaba diet
+18/08/2025,Sobremesa,gelatina original
+18/08/2025,Sobremesa,gelatina diet
+19/08/2025,Prato Principal,cupim
+19/08/2025,Prato Principal,linguiça calabresa
+19/08/2025,Prato Principal,omelete
+19/08/2025,Prato Principal,croquete de ervilhas
+19/08/2025,Guarnicao,macarrão ao sugo
+19/08/2025,Guarnicao,abrobinha
+19/08/2025,Saladas,repolho
+19/08/2025,Saladas,tomate
+19/08/2025,Saladas,chuchu
+19/08/2025,Saladas,maionese de batata
+19/08/2025,Saladas,vinagrete
+19/08/2025,Sopa,canja
+19/08/2025,Sobremesa,doce de banana
+19/08/2025,Sobremesa,salada de frutas
+19/08/2025,Sobremesa,sagu de uva diet
+19/08/2025,Sobremesa,gelatina original
+19/08/2025,Sobremesa,gelatina diet
+20/08/2025,Prato Principal,contrafilé grelhado
+20/08/2025,Prato Principal,filé de linguado
+20/08/2025,Prato Principal,ovo frito
+20/08/2025,Prato Principal,kafta vegetariana
+20/08/2025,Guarnicao,batata doce
+20/08/2025,Guarnicao,brócolis
+20/08/2025,Saladas,alface
+20/08/2025,Saladas,cebolote
+20/08/2025,Saladas,beterraba cozida
+20/08/2025,Saladas,caponata de berinjela
+20/08/2025,Saladas,vinagrete
+20/08/2025,Sopa,canjiquinha
+20/08/2025,Sobremesa,pudim de baunilha
+20/08/2025,Sobremesa,mamão
+20/08/2025,Sobremesa,arroz doce diet
+20/08/2025,Sobremesa,gelatina original
+20/08/2025,Sobremesa,gelatina diet
+21/08/2025,Prato Principal,feijoada
+21/08/2025,Prato Principal,filé de frango grelhado
+21/08/2025,Prato Principal,ovozido
+21/08/2025,Prato Principal,quiche de alho poró
+21/08/2025,Guarnicao,farofa
+21/08/2025,Guarnicao,couve
+21/08/2025,Saladas,escarola
+21/08/2025,Saladas,coleslaw
+21/08/2025,Saladas,batata bolinha
+21/08/2025,Saladas,mandiquinha com ervilhas
+21/08/2025,Saladas,vinagrete
+21/08/2025,Sopa,creme de legumes
+21/08/2025,Sobremesa,pavê de chocolate
+21/08/2025,Sobremesa,laranja
+21/08/2025,Sobremesa,arroz doce diet
+21/08/2025,Sobremesa,gelatina original
+21/08/2025,Sobremesa,gelatina diet
+22/08/2025,Prato Principal,fraldinha
+22/08/2025,Prato Principal,frango xadrez
+22/08/2025,Prato Principal,ovo frito
+22/08/2025,Prato Principal,suflê de alho poró
+22/08/2025,Guarnicao,rondelli de queijo
+22/08/2025,Guarnicao,espinafre
+22/08/2025,Saladas,alface
+22/08/2025,Saladas,tomate
+22/08/2025,Saladas,cenoura tropical
+22/08/2025,Saladas,vagem com palmito
+22/08/2025,Saladas,molho italiano
+22/08/2025,Sopa,carioca
+22/08/2025,Sobremesa,doce de abóbora
+22/08/2025,Sobremesa,melão
+22/08/2025,Sobremesa,canjica diet
+22/08/2025,Sobremesa,gelatina original
+22/08/2025,Sobremesa,gelatina diet
+25/08/2025,Prato Principal,lombo suíno
+25/08/2025,Prato Principal,fricassê de frango
+25/08/2025,Prato Principal,ovo frito
+25/08/2025,Prato Principal,crepe de queijo
+25/08/2025,Guarnicao,batata
+25/08/2025,Guarnicao,quibe
+25/08/2025,Saladas,alface
+25/08/2025,Saladas,tomate
+25/08/2025,Saladas,soja
+25/08/2025,Saladas,brócolis
+25/08/2025,Sopa,mandioca
+25/08/2025,Sobremesa,pudim de leite condensado
+25/08/2025,Sobremesa,creme de manga diet
+25/08/2025,Sobremesa,maçã
+25/08/2025,Sobremesa,gelatina original
+25/08/2025,Sobremesa,gelatina diet
+26/08/2025,Prato Principal,alcatra
+26/08/2025,Prato Principal,cação
+26/08/2025,Prato Principal,omelete
+26/08/2025,Prato Principal,bolinho de grão de bico com queijo
+26/08/2025,Guarnicao,macarrão parisiense
+26/08/2025,Guarnicao,chuchu
+26/08/2025,Saladas,almeirão
+26/08/2025,Saladas,pepino
+26/08/2025,Saladas,seleta de legumes
+26/08/2025,Saladas,soja
+26/08/2025,Sopa,creme de tomate
+26/08/2025,Sobremesa,mousse de chocolate
+26/08/2025,Sobremesa,doce de coco diet
+26/08/2025,Sobremesa,mamão
+26/08/2025,Sobremesa,gelatina original
+26/08/2025,Sobremesa,gelatina diet
+27/08/2025,Prato Principal,filé de frango a milanesa
+27/08/2025,Prato Principal,dobradinha
+27/08/2025,Prato Principal,ovo frito
+27/08/2025,Prato Principal,pastel de marguerita
+27/08/2025,Guarnicao,farofa
+27/08/2025,Guarnicao,vagem sauté
+27/08/2025,Saladas,alface
+27/08/2025,Saladas,tomate
+27/08/2025,Saladas,vagem com milho
+27/08/2025,Saladas,mandioca
+27/08/2025,Sopa,macarrão com legumes
+27/08/2025,Sobremesa,goiabada cremosa
+27/08/2025,Sobremesa,banana assada diet
+27/08/2025,Sobremesa,melão
+27/08/2025,Sobremesa,gelatina original
+27/08/2025,Sobremesa,gelatina diet
+28/08/2025,Prato Principal,picanha suína
+28/08/2025,Prato Principal,bife de patinho
+28/08/2025,Prato Principal,ovozido
+28/08/2025,Prato Principal,strogonoff de palmito
+28/08/2025,Guarnicao,nhoque ao sugo
+28/08/2025,Guarnicao,acelga
+28/08/2025,Saladas,rúcula
+28/08/2025,Saladas,rabanete
+28/08/2025,Saladas,maxixe
+28/08/2025,Saladas,cenoura com maionese
+28/08/2025,Sopa,caldinho de feijão
+28/08/2025,Sobremesa,brigadeiro
+28/08/2025,Sobremesa,pudim de chocolate diet
+28/08/2025,Sobremesa,abacaxi
+28/08/2025,Sobremesa,gelatina original
+28/08/2025,Sobremesa,gelatina diet
+29/08/2025,Prato Principal,fraldinha
+29/08/2025,Prato Principal,filé de frango grelhado
+29/08/2025,Prato Principal,ovo frito
+29/08/2025,Prato Principal,bolinho de milho com queijo
+29/08/2025,Guarnicao,cuscuz de legumes
+29/08/2025,Guarnicao,brócolis
+29/08/2025,Saladas,alface
+29/08/2025,Saladas,tomate
+29/08/2025,Saladas,couve-flor
+29/08/2025,Saladas,beterraba cozida
+29/08/2025,Sopa,creme suíço
+29/08/2025,Sobremesa,curau
+29/08/2025,Sobremesa,compota de abacaxi
+29/08/2025,Sobremesa,melancia
+29/08/2025,Sobremesa,gelatina original
+29/08/2025,Sobremesa,gelatina diet
+29/08/2025,Sobremesa,bolo de aniversário
+01/09/2025,Prato Principal,alcatra
+01/09/2025,Prato Principal,fricassê de frango
+01/09/2025,Prato Principal,ovo frito
+01/09/2025,Prato Principal,quiche de alho poró
+01/09/2025,Guarnicao,macarrão ao sugo
+01/09/2025,Guarnicao,jiló
+01/09/2025,Saladas,rúcula
+01/09/2025,Saladas,tomate
+01/09/2025,Saladas,vagem
+01/09/2025,Saladas,maionese de legumes
+01/09/2025,Sopa,caldinho de feijão
+01/09/2025,Sobremesa,tortinha de limão
+01/09/2025,Sobremesa,maçã
+01/09/2025,Sobremesa,sagu de uva diet
+01/09/2025,Sobremesa,gelatina original
+01/09/2025,Sobremesa,gelatina diet
+02/09/2025,Prato Principal,cupim
+02/09/2025,Prato Principal,filé de tilápia
+02/09/2025,Prato Principal,omelete
+02/09/2025,Prato Principal,almôndegas de proteína de soja
+02/09/2025,Guarnicao,batata frita
+02/09/2025,Guarnicao,abrobinha
+02/09/2025,Saladas,alface
+02/09/2025,Saladas,tomate
+02/09/2025,Saladas,berinjela
+02/09/2025,Saladas,couve-flor com pimentão
+02/09/2025,Sopa,creme de abóbora
+02/09/2025,Sobremesa,banana caramelada
+02/09/2025,Sobremesa,compota de mamão diet
+02/09/2025,Sobremesa,melão
+02/09/2025,Sobremesa,gelatina original
+02/09/2025,Sobremesa,gelatina diet
+03/09/2025,Prato Principal,feijoada
+03/09/2025,Prato Principal,filé de frango grelhado
+03/09/2025,Prato Principal,ovo frito
+03/09/2025,Prato Principal,pastel assado
+03/09/2025,Guarnicao,farofa
+03/09/2025,Guarnicao,couve
+03/09/2025,Saladas,acelga
+03/09/2025,Saladas,batata bolinha
+03/09/2025,Saladas,cenoura ralada
+03/09/2025,Saladas,beterraba cozida
+03/09/2025,Sopa,creme de mandioquinha
+03/09/2025,Sobremesa,goiabada cremosa
+03/09/2025,Sobremesa,creme de manga diet
+03/09/2025,Sobremesa,laranja
+03/09/2025,Sobremesa,gelatina original
+03/09/2025,Sobremesa,gelatina diet
+04/09/2025,Prato Principal,strogonoff de carne
+04/09/2025,Prato Principal,frango assado
+04/09/2025,Prato Principal,ovozido
+04/09/2025,Prato Principal,yakissoba vegetariano
+04/09/2025,Guarnicao,batata palha
+04/09/2025,Guarnicao,jardineira de legumes
+04/09/2025,Saladas,alface
+04/09/2025,Saladas,tabule
+04/09/2025,Saladas,tomate
+04/09/2025,Saladas,chuchu com milho
+04/09/2025,Sopa,creme de cara
+04/09/2025,Sobremesa,delícia de abacaxi
+04/09/2025,Sobremesa,pudim de morango diet
+04/09/2025,Sobremesa,mamão
+04/09/2025,Sobremesa,gelatina original
+04/09/2025,Sobremesa,gelatina diet
+05/09/2025,Prato Principal,bife de coxão mole
+05/09/2025,Prato Principal,picanha suína
+05/09/2025,Prato Principal,ovo mexido
+05/09/2025,Prato Principal,lasanha de abrobinha
+05/09/2025,Guarnicao,acelga
+05/09/2025,Guarnicao,mandioca
+05/09/2025,Saladas,alface
+05/09/2025,Saladas,tomate
+05/09/2025,Saladas,brócolis
+05/09/2025,Saladas,guacamole
+05/09/2025,Sopa,fubá com ovos
+05/09/2025,Sobremesa,pudim de padaria
+05/09/2025,Sobremesa,canjica diet
+05/09/2025,Sobremesa,melancia
+05/09/2025,Sobremesa,gelatina original
+05/09/2025,Sobremesa,gelatina diet
